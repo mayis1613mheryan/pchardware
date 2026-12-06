@@ -17,8 +17,8 @@ export function Navbar({ active, onNavigate }: HudProps) {
           <span>{brand}</span>
         </button>
 
-        <div className="flex items-center gap-4 md:gap-6">
-          <span className="font-display text-sm tabular-nums text-white/50">
+        <div className="flex items-center gap-2 md:gap-6">
+          <span className="hidden font-display text-sm tabular-nums text-white/50 sm:inline">
             <span className="text-paper">{String(active + 1).padStart(2, '0')}</span> / {String(slides.length).padStart(2, '0')}
           </span>
           <button
@@ -28,6 +28,12 @@ export function Navbar({ active, onNavigate }: HudProps) {
           >
             {slides[slides.length - 1].nav}
           </button>
+          <a
+            href="accessories.html"
+            className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm backdrop-blur-md transition hover:border-accent hover:bg-accent/15"
+          >
+            Աքսեսուարներ
+          </a>
         </div>
       </nav>
     </header>
